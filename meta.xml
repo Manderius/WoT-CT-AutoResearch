@@ -2,9 +2,9 @@
   <!-- Techical MOD ID -->
   <id>noobkiller3759.ct_autoresearch</id>
   <!-- Package version -->
-  <version>1.9.3</version>
+  <version>1.9.4</version>
   <!-- Human readable name -->
   <name>CT AutoResearch and AutoTrain</name>
   <!-- Human readable description -->
-  <description>Research vehicles and train crews in a single click!</description>
+  <description>Research vehicles and train crews in a single click! Updated for WoT EU Update 2.4.1 Common Test.</description>
 </root>

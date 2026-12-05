@@ -2,33 +2,21 @@
 
 import BigWorld
 from CurrentVehicle import g_currentVehicle
-from CurrentVehicle import g_currentPreviewVehicle
-from gui.Scaleform.daapi.view.lobby.techtree import dumpers
 from gui.Scaleform.daapi.view.lobby.techtree.settings import NODE_STATE
-from gui.Scaleform.daapi.view.lobby.techtree.data import ResearchItemsData
-from gui.Scaleform.daapi.view.lobby.techtree.settings import UnlockProps
 from gui.Scaleform.daapi.view.lobby.techtree.techtree_dp import g_techTreeDP
 from gui.Scaleform.daapi.view.lobby.techtree import unlock
 from debug_utils import LOG_NOTE
 from gui.shared.utils import decorators
 from gui.shared.gui_items.items_actions import factory as ItemsActionsFactory
 from gui import SystemMessages
-from gui.Scaleform.framework.managers.containers import POP_UP_CRITERIA
-from gui.Scaleform.genConsts.PREBATTLE_ALIASES import PREBATTLE_ALIASES
-from frameworks.wulf import WindowLayer
-from gui.app_loader.decorators import def_lobby
 from gui.shared.gui_items.Vehicle import Vehicle
 from items import vehicles
 from gui.Scaleform.daapi.view.lobby.techtree.research_page import Research
 from gui.Scaleform.genConsts.NODE_STATE_FLAGS import NODE_STATE_FLAGS
-from gui.Scaleform.daapi.view.lobby.techtree.settings import NODE_STATE
-from skeletons.gui.game_control import IPlatoonController
 from gui.impl.lobby.platoon.platoon_config import EPlatoonLayout, buildCurrentLayouts
 from skeletons.gui.impl import IGuiLoader
 from helpers import dependency
 
-import unicodedata
-import imp
 import time
 
 #endregion
